@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated outputs
+master_data.xlsx
+output_excel/
+
+# Project-specific input data
+input_pdfs/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Leftover placeholder directory
+/{input_pdfs,output_excel,scripts}/
